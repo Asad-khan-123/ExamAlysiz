@@ -65,7 +65,7 @@ ExamAlysiz/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git](https://github.com/Asad-khan-123/ExamAlysiz
+git clone https://github.com/Asad-khan-123/ExamAlysiz
 cd ExamAlysiz
 ```
 
